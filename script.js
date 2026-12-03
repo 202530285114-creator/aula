@@ -1,6 +1,6 @@
-const URL = "https://wpbhzbirjdinvejcrtpu.supabase.co";
+const URL = "https://frirolqplswkudygrkhh.supabase.co";
 
-const KEY = "sb_publishable_2j9JJ3mge7lX-PuaILivTw_Vr7YAGvT";
+const KEY = "sb_publishable_ygRQLBGO1gQHhwX8PPIhbg_GBurBAL0";
 
 
 // SALVAR PRODUTO
